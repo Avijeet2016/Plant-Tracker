@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="w-[80%] mx-auto my-5">
+        <h1 class="text-6xl text-green-500 font-bold mb-3">Plant Tracker</h1>
+        <div class="grid grid-cols-3 gap-5">
+            <div class="bg-amber-200 rounded-md px-3 py-2">
+                <p>Total</p>
+                <p id="total">0</p>
+            </div>
+            <div class="bg-green-200 rounded-md px-3 py-2">
+                <p>Thriving</p>
+                <p id="thriving-count">0</p>
+            </div>
+            <div class="bg-red-200 rounded-md px-3 py-2">
+                <p>Struggling</p>
+                <p id="struggling-count">0</p>
+            </div>
+        </div>
+    </header>
+    <hr class="my-5">
+    <main class="w-[80%] mx-auto">
+        <div class="mb-5">
+            <button id="all-filter-btn" class="bg-black text-white px-5 py-2 rounded-sm cursor-pointer">All</button>
+            <button id="thriving-filter-btn" class="bg-gray-400 text-white px-5 py-2 rounded-sm cursor-pointer">Thriving</button>
+            <button id="struggling-filter-btn" class="bg-gray-400 text-white px-5 py-2 rounded-sm cursor-pointer">Struggling</button>
+        </div>
+        <section id="allCard" class="space-y-2">
+            <!-- card 1  -->
+            <div class="flex justify-between border p-5 rounded-sm">
+                <div class="space-y-5">
+                    <div>
+                        <h1 class="plant-name text-4xl font-bold">Plant Name 1</h1>
+                        <p class="latin-name">Latin Name</p>
+                    </div>
+                    <div class="flex gap-2 items-center">
+                        <p class="light bg-gray-200 px-4  rounded-sm">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-4  rounded-sm">Weekly</p>
+                    </div>
+                    <div>
+                        <p class="status">Not Applicable</p>
+                    </div>
+                    <div>
+                        <p class="para">Lorem ipsum dolor, sit amet consectetu</p>
+                    </div>
+                    <div>
+                        <button class="thrive-btn bg-green-200 rounded-sm px-4 py-1">Thrive</button>
+                        <button class="struggle-btn bg-red-200 rounded-sm px-4 py-1">Struggle</button>
+                    </div>
+
+                </div>
+                <div>
+                    <button class="btn-delete bg-red-300 text-red-400 px-4 py2 rounded-sm">Delete</button>
+                </div>
+            </div>
+            <!-- card 2  -->
+            <div class="flex justify-between border p-5 rounded-sm">
+                <div class="space-y-5">
+                    <div>
+                        <h1 class="plant-name text-4xl font-bold">Plant Name 2</h1>
+                        <p class="latin-name">Latin Name</p>
+                    </div>
+                    <div class="flex gap-2 items-center">
+                        <p class="light bg-gray-200 px-4  rounded-sm">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-4  rounded-sm">Weekly</p>
+                    </div>
+                    <div>
+                        <p class="status">Not Applicable</p>
+                    </div>
+                    <div>
+                        <p class="para">Lorem ipsum dolor, sit amet consectetu</p>
+                    </div>
+                    <div>
+                        <button class="thrive-btn bg-green-200 rounded-sm px-4 py-1">Thrive</button>
+                        <button class="struggle-btn bg-red-200 rounded-sm px-4 py-1">Struggle</button>
+                    </div>
+
+                </div>
+                <div>
+                    <button class="btn-delete bg-red-300 text-red-400 px-4 py2 rounded-sm">Delete</button>
+                </div>
+            </div>
+            <!-- card 3 -->
+            <div class="flex justify-between border p-5 rounded-sm">
+                <div class="space-y-5">
+                    <div>
+                        <h1 class="plant-name text-4xl font-bold">Plant Name 3</h1>
+                        <p class="latin-name">Latin Name</p>
+                    </div>
+                    <div class="flex gap-2 items-center">
+                        <p class="light bg-gray-200 px-4  rounded-sm">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-4  rounded-sm">Weekly</p>
+                    </div>
+                    <div>
+                        <p class="status">Not Applicable</p>
+                    </div>
+                    <div>
+                        <p class="para">Lorem ipsum dolor, sit amet consectetu</p>
+                    </div>
+                    <div>
+                        <button class="thrive-btn bg-green-200 rounded-sm px-4 py-1">Thrive</button>
+                        <button class="struggle-btn bg-red-200 rounded-sm px-4 py-1">Struggle</button>
+                    </div>
+
+                </div>
+                <div>
+                    <button class="btn-delete bg-red-300 text-red-400 px-4 py2 rounded-sm">Delete</button>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+    <script src="./Scripts/scirpt.js"></script>
+</body>
+</html>
