@@ -27,13 +27,18 @@
     <hr class="my-5">
     <main class="w-[80%] mx-auto">
         <div class="mb-5">
-            <button id="all-filter-btn" class="bg-black text-white px-5 py-2 rounded-sm cursor-pointer">All</button>
-            <button id="thriving-filter-btn" class="bg-gray-400 text-white px-5 py-2 rounded-sm cursor-pointer">Thriving</button>
-            <button id="struggling-filter-btn" class="bg-gray-400 text-white px-5 py-2 rounded-sm cursor-pointer">Struggling</button>
+            <button onclick="toggleStyle('all-filter-btn')" id="all-filter-btn" class="bg-black text-white px-5 py-2 rounded-sm cursor-pointer">All</button>
+            <button onclick="toggleStyle('thriving-filter-btn')" id="thriving-filter-btn" class="bg-gray-400 text-black px-5 py-2 rounded-sm cursor-pointer">Thriving</button>
+            <button onclick="toggleStyle('struggling-filter-btn')" id="struggling-filter-btn" class="bg-gray-400 text-black px-5 py-2 rounded-sm cursor-pointer">Struggling</button>
         </div>
-        <section id="allCard" class="space-y-2">
+        <!-- filtered section  -->
+        <section id="filtered-section" class="hidden">
+
+        </section>
+
+        <section id="allCards" class="space-y-2">
             <!-- card 1  -->
-            <div class="flex justify-between border p-5 rounded-sm">
+            <div class="card flex justify-between border p-5 rounded-sm" data-id="1">
                 <div class="space-y-5">
                     <div>
                         <h1 class="plant-name text-4xl font-bold">Plant Name 1</h1>
@@ -60,7 +65,7 @@
                 </div>
             </div>
             <!-- card 2  -->
-            <div class="flex justify-between border p-5 rounded-sm">
+            <div class="card flex justify-between border p-5 rounded-sm" data-id="2">
                 <div class="space-y-5">
                     <div>
                         <h1 class="plant-name text-4xl font-bold">Plant Name 2</h1>
@@ -87,7 +92,7 @@
                 </div>
             </div>
             <!-- card 3 -->
-            <div class="flex justify-between border p-5 rounded-sm">
+            <div class="card flex justify-between border p-5 rounded-sm" data-id="3">
                 <div class="space-y-5">
                     <div>
                         <h1 class="plant-name text-4xl font-bold">Plant Name 3</h1>
@@ -103,7 +108,7 @@
                     <div>
                         <p class="para">Lorem ipsum dolor, sit amet consectetu</p>
                     </div>
-                    <div>
+                    <div> 
                         <button class="thrive-btn bg-green-200 rounded-sm px-4 py-1">Thrive</button>
                         <button class="struggle-btn bg-red-200 rounded-sm px-4 py-1">Struggle</button>
                     </div>
